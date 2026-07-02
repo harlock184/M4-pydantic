@@ -1,0 +1,30 @@
+# --- Secretos: NUNCA versionar ---
+.env
+.env.*
+!.env.example
+
+# --- Entornos virtuales ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Editores / SO ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Langfuse / logs locales ---
+*.log

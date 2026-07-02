@@ -1,0 +1,10 @@
+# LegalMove — Agente autónomo de comparación de contratos
+# Versiones pineadas a lo realmente instalado y verificado en el venv del proyecto.
+# Stack obligatorio del Módulo 4 (sin LangGraph, sin dependencias extra).
+
+openai==2.44.0            # SDK GPT-4o multimodal (Vision)
+langchain==1.3.11         # Orquestación del pipeline fijo de 2 agentes (LCEL)
+langchain-openai==1.3.3   # ChatOpenAI para los agentes
+pydantic==2.13.4          # Validación del output estructurado (v2)
+langfuse==4.12.0          # Trazabilidad / observabilidad (v4, OpenTelemetry)
+python-dotenv==1.2.2      # Carga de variables de entorno desde .env
